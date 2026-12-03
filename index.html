@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>나만의 급등주 레이더</title>
+  <style>
+    body { font-family: -apple-system, sans-serif; background: #121212; color: #eee; padding: 20px; }
+    .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+    table { width: 100%; border-collapse: collapse; background: #1e1e1e; border-radius: 8px; overflow: hidden; }
+    th, td { padding: 12px; text-align: right; border-bottom: 1px solid #2c2c2c; }
+    th:first-child, td:first-child { text-align: left; }
+    th { background: #252525; color: #aaa; font-size: 13px; }
+    .up { color: #ff5252; font-weight: bold; }
+    a { color: #64b5f6; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h2>🚀 급등주 포착 레이더</h2>
+    <span id="updated" style="font-size: 13px; color: #888;">로딩 중...</span>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>종목명 (시장)</th>
+        <th>현재가</th>
+        <th>등락률</th>
+        <th>거래량 급증률</th>
+        <th>거래대금</th>
+      </tr>
+    </thead>
+    <tbody id="stock-list"></tbody>
+  </table>
+
+  <script>
+    fetch('stocks.json')
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById('updated').textContent = `기준: ${data.updated_at} (${data.count}종목)`;
+        const tbody = document.getElementById('stock-list');
+        tbody.innerHTML = data.stocks.map(s => `
+          <tr>
+            <td>
+              <a href="https://finance.naver.com/item/main.naver?code=${s.code}" target="_blank">${s.name}</a>
+              <span style="font-size:11px; color:#888;">${s.market}</span>
+            </td>
+            <td>${s.close.toLocaleString()}원</td>
+            <td class="up">+${s.change}%</td>
+            <td class="up">${s.vol_ratio}%</td>
+            <td>${s.amount_eok.toLocaleString()}억</td>
+          </tr>
+        `).join('');
+      });
+  </script>
+</body>
+</html>
