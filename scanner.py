@@ -133,3 +133,28 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+            res = analyze_swing_signal(st)
+            if res:
+                picked.append(res)
+            time.sleep(0.05)
+        except Exception:
+            continue
+
+    picked.sort(key=lambda x: x["amount_eok"], reverse=True)
+    top_stocks = picked[:20]
+
+    now_kst = datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S")
+    output = {
+        "updated_at": now_kst,
+        "count": len(top_stocks),
+        "stocks": top_stocks
+    }
+
+    with open("stocks.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
+
+    print(f"[{now_kst}] 스윙 후보 {len(top_stocks)}개 저장 완료")
+
+if __name__ == "__main__":
+    main()
