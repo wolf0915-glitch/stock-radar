@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04 15:55:43",
-  "count": 7,
+  "updated_at": "2026-12-04 16:09:02",
+  "count": 6,
   "stocks": [
     {
       "code": "018260",
@@ -8,17 +8,17 @@
       "market": "KOSPI",
       "close": 238000,
       "change": 2.37,
-      "amount_eok": 2472.7,
-      "vol_ratio": 347.5
+      "amount_eok": 2474.2,
+      "vol_ratio": 347.8
     },
     {
       "code": "028050",
       "name": "[눌림목] 삼성E&A",
       "market": "KOSPI",
-      "close": 66200,
-      "change": 0.76,
-      "amount_eok": 1991.4,
-      "vol_ratio": 158.7
+      "close": 66300,
+      "change": 0.91,
+      "amount_eok": 1993.3,
+      "vol_ratio": 158.8
     },
     {
       "code": "086790",
@@ -26,7 +26,7 @@
       "market": "KOSPI",
       "close": 124000,
       "change": 1.72,
-      "amount_eok": 1171.5,
+      "amount_eok": 1171.6,
       "vol_ratio": 90.5
     },
     {
@@ -35,17 +35,8 @@
       "market": "KOSPI",
       "close": 106400,
       "change": 0.02,
-      "amount_eok": 1062.4,
+      "amount_eok": 1062.5,
       "vol_ratio": 148.9
-    },
-    {
-      "code": "278470",
-      "name": "[눌림목] 에이피알",
-      "market": "KOSPI",
-      "close": 307500,
-      "change": -2.54,
-      "amount_eok": 858.3,
-      "vol_ratio": 61.3
     },
     {
       "code": "010130",
