@@ -20,9 +20,6 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install dependencies
-        run: pip install FinanceDataReader pandas
-
       - name: Run scanner
         run: python scanner.py
 
