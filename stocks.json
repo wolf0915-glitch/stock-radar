@@ -1,33 +1,24 @@
 {
-  "updated_at": "2026-12-04 16:09:02",
-  "count": 6,
+  "updated_at": "2026-12-04 16:57:06",
+  "count": 5,
   "stocks": [
     {
       "code": "018260",
       "name": "[매집초입] 삼성에스디에스",
       "market": "KOSPI",
-      "close": 238000,
-      "change": 2.37,
-      "amount_eok": 2474.2,
-      "vol_ratio": 347.8
-    },
-    {
-      "code": "028050",
-      "name": "[눌림목] 삼성E&A",
-      "market": "KOSPI",
-      "close": 66300,
-      "change": 0.91,
-      "amount_eok": 1993.3,
-      "vol_ratio": 158.8
+      "close": 239000,
+      "change": 2.8,
+      "amount_eok": 2483.5,
+      "vol_ratio": 349.1
     },
     {
       "code": "086790",
       "name": "[20일선돌파] 하나금융지주",
       "market": "KOSPI",
-      "close": 124000,
-      "change": 1.72,
-      "amount_eok": 1171.6,
-      "vol_ratio": 90.5
+      "close": 123900,
+      "change": 1.64,
+      "amount_eok": 1172.6,
+      "vol_ratio": 90.6
     },
     {
       "code": "488770",
@@ -42,10 +33,10 @@
       "code": "010130",
       "name": "[매집초입] 고려아연",
       "market": "KOSPI",
-      "close": 895000,
-      "change": 2.87,
-      "amount_eok": 294.6,
-      "vol_ratio": 215.8
+      "close": 893000,
+      "change": 2.64,
+      "amount_eok": 295.7,
+      "vol_ratio": 216.6
     },
     {
       "code": "950260",
@@ -53,8 +44,8 @@
       "market": "KOSDAQ",
       "close": 31600,
       "change": -2.47,
-      "amount_eok": 132.3,
-      "vol_ratio": 57.4
+      "amount_eok": 132.8,
+      "vol_ratio": 57.6
     }
   ]
 }
