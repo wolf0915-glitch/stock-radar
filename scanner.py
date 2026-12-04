@@ -1,45 +1,84 @@
 import json
-from datetime import datetime
+import re
+from datetime import datetime, timezone, timedelta
+import requests
+from bs4 import BeautifulSoup
 
-# GitHub Actions 환경에서도 오류 없이 실행되도록 샘플 데이터 기반 JSON 생성
-# (실제 운영 시 증권사 API 또는 외부 시세 데이터 연동으로 확장 가능)
-sample_stocks = [
-    {
-        "code": "005930",
-        "name": "삼성전자",
-        "market": "KOSPI",
-        "close": 78500,
-        "change": 5.37,
-        "vol_ratio": 342.5,
-        "amount_eok": 1420.0
-    },
-    {
-        "code": "000660",
-        "name": "SK하이닉스",
-        "market": "KOSPI",
-        "close": 192000,
-        "change": 6.12,
-        "vol_ratio": 388.0,
-        "amount_eok": 980.5
-    },
-    {
-        "code": "247540",
-        "name": "에코프로비엠",
-        "market": "KOSDAQ",
-        "close": 215000,
-        "change": 7.45,
-        "vol_ratio": 415.2,
-        "amount_eok": 650.0
-    }
-]
-
-output = {
-    "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-    "count": len(sample_stocks),
-    "stocks": sample_stocks
+KST = timezone(timedelta(hours=9))
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
 
-with open("stocks.json", "w", encoding="utf-8") as f:
-    json.dump(output, f, ensure_ascii=False, indent=2)
+def parse_number(text):
+    cleaned = re.sub(r"[^0-9.-]", "", text)
+    return float(cleaned) if cleaned else 0.0
 
-print(f"스캔 완료: {len(sample_stocks)}개 종목 저장됨")
+def fetch_naver_rise(sosok, market_name):
+    url = f"https://finance.naver.com/sise/sise_rise.naver?sosok={sosok}"
+    res = requests.get(url, headers=HEADERS, timeout=15)
+    res.encoding = "euc-kr"
+    soup = BeautifulSoup(res.text, "html.parser")
+
+    results = []
+    rows = soup.select("table.type_2 tr")
+    for row in rows:
+        cols = row.select("td")
+        if len(cols) < 10:
+            continue
+
+        link = cols[1].select_one("a")
+        if not link:
+            continue
+
+        name = link.get_text(strip=True)
+        href = link.get("href", "")
+        code_match = re.search(r"code=(\d{6})", href)
+        code = code_match.group(1) if code_match else ""
+
+        close_price = int(parse_number(cols[2].get_text(strip=True)))
+        change_rate = parse_number(cols[4].get_text(strip=True))
+        volume = parse_number(cols[5].get_text(strip=True))
+
+        # 거래대금(억) 추정: 현재가 * 거래량 / 1억
+        amount_eok = round((close_price * volume) / 100_000_000, 1)
+
+        # 조건 필터: 등락률 5% 이상 & 거래대금 100억 이상 (원하시면 숫자 조정 가능)
+        if change_rate >= 5.0 and amount_eok >= 100.0:
+            results.append({
+                "code": code,
+                "name": name,
+                "market": market_name,
+                "close": close_price,
+                "change": round(change_rate, 2),
+                "vol_ratio": int(volume),
+                "amount_eok": amount_eok
+            })
+    return results
+
+def main():
+    all_stocks = []
+    for sosok, market in [(0, "KOSPI"), (1, "KOSDAQ")]:
+        try:
+            all_stocks.extend(fetch_naver_rise(sosok, market))
+        except Exception as e:
+            print(f"{market} 조회 오류: {e}")
+
+    # 거래대금 큰 순으로 상위 20개 정렬
+    all_stocks.sort(key=lambda x: x["amount_eok"], reverse=True)
+    top_stocks = all_stocks[:20]
+
+    now_kst = datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S")
+    output = {
+        "updated_at": now_kst,
+        "count": len(top_stocks),
+        "stocks": top_stocks
+    }
+
+    with open("stocks.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
+
+    print(f"[{now_kst}] 실제 급등주 {len(top_stocks)}개 저장 완료")
+
+if __name__ == "__main__":
+    main()
+
