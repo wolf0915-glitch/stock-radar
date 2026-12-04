@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 16:57:06",
+  "updated_at": "2026-12-04 18:32:57",
   "count": 5,
   "stocks": [
     {
@@ -8,44 +8,49 @@
       "market": "KOSPI",
       "close": 239000,
       "change": 2.8,
-      "amount_eok": 2483.5,
-      "vol_ratio": 349.1
+      "amount_eok": 2498.1,
+      "tag": "매집초입",
+      "vol_ratio": 351.3
     },
     {
-      "code": "086790",
-      "name": "[20일선돌파] 하나금융지주",
+      "code": "078930",
+      "name": "[눌림목] GS",
       "market": "KOSPI",
-      "close": 123900,
-      "change": 1.64,
-      "amount_eok": 1172.6,
-      "vol_ratio": 90.6
-    },
-    {
-      "code": "488770",
-      "name": "[20일선돌파] KODEX 머니마켓액티브",
-      "market": "KOSPI",
-      "close": 106400,
-      "change": 0.02,
-      "amount_eok": 1062.5,
-      "vol_ratio": 148.9
+      "close": 80300,
+      "change": -2.9,
+      "amount_eok": 371.1,
+      "tag": "눌림목",
+      "vol_ratio": 95.5
     },
     {
       "code": "010130",
       "name": "[매집초입] 고려아연",
       "market": "KOSPI",
-      "close": 893000,
-      "change": 2.64,
-      "amount_eok": 295.7,
-      "vol_ratio": 216.6
+      "close": 904000,
+      "change": 3.91,
+      "amount_eok": 298.8,
+      "tag": "매집초입",
+      "vol_ratio": 218.9
     },
     {
       "code": "950260",
       "name": "[눌림목] 인제니아테라퓨틱스(Reg.S)",
       "market": "KOSDAQ",
-      "close": 31600,
-      "change": -2.47,
-      "amount_eok": 132.8,
-      "vol_ratio": 57.6
+      "close": 31650,
+      "change": -2.31,
+      "amount_eok": 134.1,
+      "tag": "눌림목",
+      "vol_ratio": 58.2
+    },
+    {
+      "code": "035760",
+      "name": "[눌림목] CJ ENM",
+      "market": "KOSDAQ",
+      "close": 52600,
+      "change": -2.77,
+      "amount_eok": 51.6,
+      "tag": "눌림목",
+      "vol_ratio": 70.6
     }
   ]
 }
