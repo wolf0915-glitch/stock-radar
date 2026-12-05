@@ -1,46 +1,66 @@
 {
-  "updated_at": "2026-12-04 18:32:57",
-  "count": 5,
+  "updated_at": "2026-12-05 18:59:29",
+  "count": 7,
   "stocks": [
     {
       "code": "018260",
       "name": "[매집초입] 삼성에스디에스",
       "market": "KOSPI",
-      "close": 239000,
-      "change": 2.8,
-      "amount_eok": 2498.1,
+      "close": 239500,
+      "change": 3.01,
+      "amount_eok": 2526.7,
       "tag": "매집초입",
-      "vol_ratio": 351.3
+      "vol_ratio": 355.4
     },
     {
-      "code": "078930",
-      "name": "[눌림목] GS",
+      "code": "278470",
+      "name": "[눌림목] 에이피알",
       "market": "KOSPI",
-      "close": 80300,
-      "change": -2.9,
-      "amount_eok": 371.1,
+      "close": 306500,
+      "change": -2.85,
+      "amount_eok": 877.0,
       "tag": "눌림목",
-      "vol_ratio": 95.5
+      "vol_ratio": 62.7
+    },
+    {
+      "code": "253590",
+      "name": "[매집초입] 네오셈",
+      "market": "KOSDAQ",
+      "close": 13140,
+      "change": 2.1,
+      "amount_eok": 579.4,
+      "tag": "매집초입",
+      "vol_ratio": 370.7
     },
     {
       "code": "010130",
       "name": "[매집초입] 고려아연",
       "market": "KOSPI",
-      "close": 904000,
-      "change": 3.91,
-      "amount_eok": 298.8,
+      "close": 906000,
+      "change": 4.14,
+      "amount_eok": 305.7,
       "tag": "매집초입",
-      "vol_ratio": 218.9
+      "vol_ratio": 224.0
     },
     {
       "code": "950260",
       "name": "[눌림목] 인제니아테라퓨틱스(Reg.S)",
       "market": "KOSDAQ",
-      "close": 31650,
-      "change": -2.31,
-      "amount_eok": 134.1,
+      "close": 31750,
+      "change": -2.01,
+      "amount_eok": 135.4,
       "tag": "눌림목",
-      "vol_ratio": 58.2
+      "vol_ratio": 58.7
+    },
+    {
+      "code": "420770",
+      "name": "[눌림목] 기가비스",
+      "market": "KOSDAQ",
+      "close": 82700,
+      "change": -2.71,
+      "amount_eok": 102.9,
+      "tag": "눌림목",
+      "vol_ratio": 84.4
     },
     {
       "code": "035760",
@@ -48,9 +68,9 @@
       "market": "KOSDAQ",
       "close": 52600,
       "change": -2.77,
-      "amount_eok": 51.6,
+      "amount_eok": 52.2,
       "tag": "눌림목",
-      "vol_ratio": 70.6
+      "vol_ratio": 71.4
     }
   ]
 }
