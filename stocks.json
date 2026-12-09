@@ -1,166 +1,206 @@
 {
-  "updated_at": "2026-12-08 16:54:27",
-  "count": 16,
+  "updated_at": "2026-12-09 17:30:59",
+  "count": 20,
   "stocks": [
+    {
+      "code": "263860",
+      "name": "[눌림목] 지니언스",
+      "market": "KOSDAQ",
+      "close": 66800,
+      "change": 1.21,
+      "amount_eok": 3037.1,
+      "tag": "눌림목",
+      "vol_ratio": 97.3
+    },
+    {
+      "code": "064400",
+      "name": "[눌림목] LG씨엔에스",
+      "market": "KOSPI",
+      "close": 91200,
+      "change": 1.45,
+      "amount_eok": 2362.6,
+      "tag": "눌림목",
+      "vol_ratio": 63.3
+    },
+    {
+      "code": "018260",
+      "name": "[눌림목] 삼성에스디에스",
+      "market": "KOSPI",
+      "close": 276000,
+      "change": 0.18,
+      "amount_eok": 1688.4,
+      "tag": "눌림목",
+      "vol_ratio": 77.7
+    },
+    {
+      "code": "036930",
+      "name": "[눌림목] 주성엔지니어링",
+      "market": "KOSDAQ",
+      "close": 150600,
+      "change": -2.78,
+      "amount_eok": 1005.9,
+      "tag": "눌림목",
+      "vol_ratio": 45.9
+    },
     {
       "code": "028050",
       "name": "[눌림목] 삼성E&A",
       "market": "KOSPI",
-      "close": 68400,
-      "change": 1.48,
-      "amount_eok": 1127.0,
+      "close": 67200,
+      "change": -2.18,
+      "amount_eok": 944.2,
       "tag": "눌림목",
-      "vol_ratio": 73.7
+      "vol_ratio": 62.6
+    },
+    {
+      "code": "277810",
+      "name": "[눌림목] 레인보우로보틱스",
+      "market": "KOSDAQ",
+      "close": 526000,
+      "change": 1.35,
+      "amount_eok": 846.0,
+      "tag": "눌림목",
+      "vol_ratio": 58.3
+    },
+    {
+      "code": "053800",
+      "name": "[눌림목] 안랩",
+      "market": "KOSDAQ",
+      "close": 193300,
+      "change": -2.86,
+      "amount_eok": 815.9,
+      "tag": "눌림목",
+      "vol_ratio": 41.4
     },
     {
       "code": "010120",
       "name": "[눌림목] LS ELECTRIC",
       "market": "KOSPI",
-      "close": 154400,
-      "change": 0.92,
-      "amount_eok": 973.3,
+      "close": 152500,
+      "change": -0.59,
+      "amount_eok": 786.0,
       "tag": "눌림목",
-      "vol_ratio": 49.5
+      "vol_ratio": 42.2
     },
     {
-      "code": "298040",
-      "name": "[눌림목] 효성중공업",
-      "market": "KOSPI",
-      "close": 2206000,
-      "change": 0.36,
-      "amount_eok": 966.2,
+      "code": "058610",
+      "name": "[눌림목] 에스피지",
+      "market": "KOSDAQ",
+      "close": 101900,
+      "change": 0.1,
+      "amount_eok": 585.4,
       "tag": "눌림목",
-      "vol_ratio": 50.4
+      "vol_ratio": 110.6
+    },
+    {
+      "code": "005490",
+      "name": "[눌림목] POSCO홀딩스",
+      "market": "KOSPI",
+      "close": 286500,
+      "change": -1.04,
+      "amount_eok": 575.5,
+      "tag": "눌림목",
+      "vol_ratio": 71.7
+    },
+    {
+      "code": "086280",
+      "name": "[매집초입] 현대글로비스",
+      "market": "KOSPI",
+      "close": 220500,
+      "change": 3.04,
+      "amount_eok": 566.7,
+      "tag": "매집초입",
+      "vol_ratio": 252.8
+    },
+    {
+      "code": "319400",
+      "name": "[매집초입] 현대무벡스",
+      "market": "KOSDAQ",
+      "close": 19580,
+      "change": 2.25,
+      "amount_eok": 519.9,
+      "tag": "매집초입",
+      "vol_ratio": 269.0
+    },
+    {
+      "code": "003670",
+      "name": "[눌림목] 포스코퓨처엠",
+      "market": "KOSPI",
+      "close": 184200,
+      "change": -2.02,
+      "amount_eok": 460.1,
+      "tag": "눌림목",
+      "vol_ratio": 82.1
+    },
+    {
+      "code": "083450",
+      "name": "[매집초입] GST",
+      "market": "KOSDAQ",
+      "close": 46300,
+      "change": 1.42,
+      "amount_eok": 454.1,
+      "tag": "매집초입",
+      "vol_ratio": 326.6
+    },
+    {
+      "code": "086520",
+      "name": "[눌림목] 에코프로",
+      "market": "KOSDAQ",
+      "close": 74000,
+      "change": -1.73,
+      "amount_eok": 429.2,
+      "tag": "눌림목",
+      "vol_ratio": 90.0
+    },
+    {
+      "code": "247540",
+      "name": "[눌림목] 에코프로비엠",
+      "market": "KOSDAQ",
+      "close": 97400,
+      "change": 0.0,
+      "amount_eok": 413.4,
+      "tag": "눌림목",
+      "vol_ratio": 110.7
+    },
+    {
+      "code": "079550",
+      "name": "[눌림목] LIG디펜스앤에어로스페이스",
+      "market": "KOSPI",
+      "close": 412500,
+      "change": -2.48,
+      "amount_eok": 403.0,
+      "tag": "눌림목",
+      "vol_ratio": 64.4
     },
     {
       "code": "010170",
       "name": "[눌림목] 대한광통신",
       "market": "KOSDAQ",
-      "close": 15400,
-      "change": 1.05,
-      "amount_eok": 571.2,
+      "close": 15370,
+      "change": -0.19,
+      "amount_eok": 396.7,
       "tag": "눌림목",
-      "vol_ratio": 83.4
+      "vol_ratio": 55.6
     },
     {
-      "code": "247540",
-      "name": "[20일선돌파] 에코프로비엠",
-      "market": "KOSDAQ",
-      "close": 96700,
-      "change": 11.02,
-      "amount_eok": 487.8,
-      "tag": "20일선돌파",
-      "vol_ratio": 156.9
-    },
-    {
-      "code": "011070",
-      "name": "[눌림목] LG이노텍",
+      "code": "006260",
+      "name": "[눌림목] LS",
       "market": "KOSPI",
-      "close": 315000,
-      "change": 1.29,
-      "amount_eok": 388.2,
+      "close": 232500,
+      "change": -1.27,
+      "amount_eok": 356.2,
       "tag": "눌림목",
-      "vol_ratio": 58.1
+      "vol_ratio": 60.0
     },
     {
-      "code": "001040",
-      "name": "[매집초입] CJ",
+      "code": "003550",
+      "name": "[눌림목] LG",
       "market": "KOSPI",
-      "close": 144000,
-      "change": 2.93,
-      "amount_eok": 342.2,
-      "tag": "매집초입",
-      "vol_ratio": 248.3
-    },
-    {
-      "code": "010130",
-      "name": "[눌림목] 고려아연",
-      "market": "KOSPI",
-      "close": 1010000,
-      "change": 0.6,
-      "amount_eok": 237.7,
+      "close": 108400,
+      "change": 0.37,
+      "amount_eok": 354.4,
       "tag": "눌림목",
-      "vol_ratio": 82.8
-    },
-    {
-      "code": "052400",
-      "name": "[눌림목] 코나아이",
-      "market": "KOSDAQ",
-      "close": 27550,
-      "change": 0.36,
-      "amount_eok": 219.1,
-      "tag": "눌림목",
-      "vol_ratio": 126.5
-    },
-    {
-      "code": "011200",
-      "name": "[눌림목] HMM",
-      "market": "KOSPI",
-      "close": 23950,
-      "change": -2.24,
-      "amount_eok": 202.1,
-      "tag": "눌림목",
-      "vol_ratio": 70.1
-    },
-    {
-      "code": "347700",
-      "name": "[눌림목] 스피어",
-      "market": "KOSDAQ",
-      "close": 22700,
-      "change": 0.44,
-      "amount_eok": 171.6,
-      "tag": "눌림목",
-      "vol_ratio": 37.5
-    },
-    {
-      "code": "095610",
-      "name": "[눌림목] 테스",
-      "market": "KOSDAQ",
-      "close": 89500,
-      "change": 1.47,
-      "amount_eok": 162.6,
-      "tag": "눌림목",
-      "vol_ratio": 58.6
-    },
-    {
-      "code": "000720",
-      "name": "[눌림목] 현대건설",
-      "market": "KOSPI",
-      "close": 82000,
-      "change": 1.49,
-      "amount_eok": 160.4,
-      "tag": "눌림목",
-      "vol_ratio": 48.0
-    },
-    {
-      "code": "083450",
-      "name": "[눌림목] GST",
-      "market": "KOSDAQ",
-      "close": 45650,
-      "change": 0.11,
-      "amount_eok": 121.7,
-      "tag": "눌림목",
-      "vol_ratio": 107.5
-    },
-    {
-      "code": "440110",
-      "name": "[눌림목] 파두",
-      "market": "KOSDAQ",
-      "close": 32000,
-      "change": -0.31,
-      "amount_eok": 120.6,
-      "tag": "눌림목",
-      "vol_ratio": 49.0
-    },
-    {
-      "code": "232140",
-      "name": "[눌림목] 와이씨",
-      "market": "KOSDAQ",
-      "close": 13880,
-      "change": 1.02,
-      "amount_eok": 74.3,
-      "tag": "눌림목",
-      "vol_ratio": 39.2
+      "vol_ratio": 86.6
     }
   ]
 }
