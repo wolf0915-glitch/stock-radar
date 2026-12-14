@@ -1,176 +1,146 @@
 {
-  "updated_at": "2026-12-11 17:27:55",
-  "count": 17,
+  "updated_at": "2026-12-14 18:05:53",
+  "count": 14,
   "stocks": [
     {
-      "code": "053800",
-      "name": "[눌림목] 안랩",
-      "market": "KOSDAQ",
-      "close": 215000,
-      "change": 0.7,
-      "amount_eok": 1216.6,
+      "code": "064400",
+      "name": "[눌림목] LG씨엔에스",
+      "market": "KOSPI",
+      "close": 92200,
+      "change": 1.21,
+      "amount_eok": 1276.5,
       "tag": "눌림목",
-      "vol_ratio": 58.0
+      "vol_ratio": 45.0
+    },
+    {
+      "code": "018260",
+      "name": "[눌림목] 삼성에스디에스",
+      "market": "KOSPI",
+      "close": 275000,
+      "change": -0.72,
+      "amount_eok": 1153.2,
+      "tag": "눌림목",
+      "vol_ratio": 45.3
+    },
+    {
+      "code": "437730",
+      "name": "[눌림목] 삼현",
+      "market": "KOSDAQ",
+      "close": 82100,
+      "change": 0.86,
+      "amount_eok": 881.0,
+      "tag": "눌림목",
+      "vol_ratio": 60.0
+    },
+    {
+      "code": "352820",
+      "name": "[20일선돌파] 하이브",
+      "market": "KOSPI",
+      "close": 190200,
+      "change": 8.07,
+      "amount_eok": 579.9,
+      "tag": "20일선돌파",
+      "vol_ratio": 195.9
+    },
+    {
+      "code": "307950",
+      "name": "[눌림목] 현대오토에버",
+      "market": "KOSPI",
+      "close": 431500,
+      "change": 1.41,
+      "amount_eok": 525.8,
+      "tag": "눌림목",
+      "vol_ratio": 96.6
     },
     {
       "code": "058610",
       "name": "[눌림목] 에스피지",
       "market": "KOSDAQ",
-      "close": 108600,
-      "change": -0.55,
-      "amount_eok": 971.1,
+      "close": 108800,
+      "change": -0.37,
+      "amount_eok": 445.2,
       "tag": "눌림목",
-      "vol_ratio": 112.8
+      "vol_ratio": 47.5
     },
     {
       "code": "005490",
       "name": "[눌림목] POSCO홀딩스",
       "market": "KOSPI",
       "close": 278000,
-      "change": -2.8,
-      "amount_eok": 599.8,
+      "change": 0.36,
+      "amount_eok": 442.5,
       "tag": "눌림목",
-      "vol_ratio": 73.6
+      "vol_ratio": 55.1
     },
     {
-      "code": "307950",
-      "name": "[눌림목] 현대오토에버",
-      "market": "KOSPI",
-      "close": 425500,
-      "change": -0.93,
-      "amount_eok": 512.3,
-      "tag": "눌림목",
-      "vol_ratio": 93.1
-    },
-    {
-      "code": "267250",
-      "name": "[눌림목] HD현대",
-      "market": "KOSPI",
-      "close": 155000,
-      "change": -1.9,
-      "amount_eok": 498.4,
-      "tag": "눌림목",
-      "vol_ratio": 73.7
-    },
-    {
-      "code": "090710",
-      "name": "[눌림목] 휴림로봇",
+      "code": "141080",
+      "name": "[20일선돌파] 리가켐바이오",
       "market": "KOSDAQ",
-      "close": 7660,
-      "change": -2.3,
-      "amount_eok": 214.4,
-      "tag": "눌림목",
-      "vol_ratio": 54.7
+      "close": 69800,
+      "change": 15.18,
+      "amount_eok": 321.3,
+      "tag": "20일선돌파",
+      "vol_ratio": 167.9
     },
     {
-      "code": "032640",
-      "name": "[눌림목] LG유플러스",
-      "market": "KOSPI",
-      "close": 15380,
-      "change": -2.9,
-      "amount_eok": 197.7,
+      "code": "060250",
+      "name": "[눌림목] NHN KCP",
+      "market": "KOSDAQ",
+      "close": 15330,
+      "change": 0.86,
+      "amount_eok": 246.8,
       "tag": "눌림목",
-      "vol_ratio": 97.9
+      "vol_ratio": 118.9
     },
     {
-      "code": "003550",
-      "name": "[눌림목] LG",
+      "code": "138930",
+      "name": "[20일선돌파] BNK금융지주",
       "market": "KOSPI",
-      "close": 105400,
-      "change": -2.04,
-      "amount_eok": 192.2,
+      "close": 13370,
+      "change": 2.77,
+      "amount_eok": 230.3,
+      "tag": "20일선돌파",
+      "vol_ratio": 189.3
+    },
+    {
+      "code": "062040",
+      "name": "[눌림목] 산일전기",
+      "market": "KOSPI",
+      "close": 129900,
+      "change": 0.31,
+      "amount_eok": 207.5,
       "tag": "눌림목",
-      "vol_ratio": 39.8
+      "vol_ratio": 67.2
+    },
+    {
+      "code": "440110",
+      "name": "[눌림목] 파두",
+      "market": "KOSDAQ",
+      "close": 29850,
+      "change": 1.02,
+      "amount_eok": 157.6,
+      "tag": "눌림목",
+      "vol_ratio": 86.8
+    },
+    {
+      "code": "003380",
+      "name": "[눌림목] 하림지주",
+      "market": "KOSDAQ",
+      "close": 12850,
+      "change": 1.1,
+      "amount_eok": 92.2,
+      "tag": "눌림목",
+      "vol_ratio": 38.6
     },
     {
       "code": "021240",
       "name": "[눌림목] 코웨이",
       "market": "KOSPI",
-      "close": 107300,
-      "change": 1.13,
-      "amount_eok": 136.6,
+      "close": 107600,
+      "change": 0.75,
+      "amount_eok": 75.0,
       "tag": "눌림목",
-      "vol_ratio": 80.2
-    },
-    {
-      "code": "466100",
-      "name": "[눌림목] 클로봇",
-      "market": "KOSDAQ",
-      "close": 25100,
-      "change": -2.33,
-      "amount_eok": 126.9,
-      "tag": "눌림목",
-      "vol_ratio": 58.1
-    },
-    {
-      "code": "042000",
-      "name": "[눌림목] 카페24",
-      "market": "KOSDAQ",
-      "close": 22800,
-      "change": 1.33,
-      "amount_eok": 125.0,
-      "tag": "눌림목",
-      "vol_ratio": 27.3
-    },
-    {
-      "code": "358570",
-      "name": "[눌림목] 지아이이노베이션",
-      "market": "KOSDAQ",
-      "close": 9920,
-      "change": -0.3,
-      "amount_eok": 110.3,
-      "tag": "눌림목",
-      "vol_ratio": 56.5
-    },
-    {
-      "code": "010130",
-      "name": "[눌림목] 고려아연",
-      "market": "KOSPI",
-      "close": 967000,
-      "change": -2.72,
-      "amount_eok": 106.3,
-      "tag": "눌림목",
-      "vol_ratio": 34.2
-    },
-    {
-      "code": "032500",
-      "name": "[눌림목] 케이엠더블유",
-      "market": "KOSDAQ",
-      "close": 22800,
-      "change": 1.11,
-      "amount_eok": 97.7,
-      "tag": "눌림목",
-      "vol_ratio": 83.8
-    },
-    {
-      "code": "323280",
-      "name": "[눌림목] 태성",
-      "market": "KOSDAQ",
-      "close": 48900,
-      "change": -2.1,
-      "amount_eok": 83.0,
-      "tag": "눌림목",
-      "vol_ratio": 47.6
-    },
-    {
-      "code": "096530",
-      "name": "[눌림목] 씨젠",
-      "market": "KOSDAQ",
-      "close": 25300,
-      "change": -2.32,
-      "amount_eok": 65.3,
-      "tag": "눌림목",
-      "vol_ratio": 52.8
-    },
-    {
-      "code": "127120",
-      "name": "[눌림목] 제이에스링크",
-      "market": "KOSDAQ",
-      "close": 23300,
-      "change": -2.71,
-      "amount_eok": 54.6,
-      "tag": "눌림목",
-      "vol_ratio": 32.5
+      "vol_ratio": 45.7
     }
   ]
 }
