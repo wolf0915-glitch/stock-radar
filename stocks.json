@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:42:13",
+  "updated_at": "2026-12-31 16:46:16",
   "count": 20,
   "stocks": [
     {
@@ -16,11 +16,11 @@
       "code": "009830",
       "name": "[눌림목] 한화솔루션",
       "market": "KOSPI",
-      "close": 27150,
-      "change": -0.18,
-      "amount_eok": 1126.5,
+      "close": 27200,
+      "change": 0.0,
+      "amount_eok": 1177.5,
       "tag": "눌림목",
-      "vol_ratio": 109.1
+      "vol_ratio": 114.0
     },
     {
       "code": "051910",
@@ -28,59 +28,59 @@
       "market": "KOSPI",
       "close": 287500,
       "change": 2.86,
-      "amount_eok": 834.9,
+      "amount_eok": 837.1,
       "tag": "매집초입",
-      "vol_ratio": 243.9
+      "vol_ratio": 244.6
     },
     {
       "code": "196170",
       "name": "[눌림목] 알테오젠",
       "market": "KOSDAQ",
-      "close": 190400,
-      "change": 0.95,
-      "amount_eok": 802.6,
+      "close": 191200,
+      "change": 1.38,
+      "amount_eok": 828.4,
       "tag": "눌림목",
-      "vol_ratio": 122.9
+      "vol_ratio": 126.9
     },
     {
       "code": "347700",
       "name": "[눌림목] 스피어",
       "market": "KOSDAQ",
-      "close": 31450,
-      "change": 0.64,
-      "amount_eok": 702.3,
+      "close": 31600,
+      "change": 1.12,
+      "amount_eok": 734.0,
       "tag": "눌림목",
-      "vol_ratio": 100.5
+      "vol_ratio": 105.0
     },
     {
       "code": "352820",
       "name": "[20일선돌파] 하이브",
       "market": "KOSPI",
-      "close": 190000,
-      "change": 7.89,
-      "amount_eok": 589.6,
+      "close": 190200,
+      "change": 8.01,
+      "amount_eok": 597.8,
       "tag": "20일선돌파",
-      "vol_ratio": 248.5
+      "vol_ratio": 251.9
     },
     {
       "code": "010060",
       "name": "[눌림목] OCI홀딩스",
       "market": "KOSPI",
-      "close": 233500,
-      "change": -0.21,
-      "amount_eok": 534.4,
+      "close": 234000,
+      "change": 0.0,
+      "amount_eok": 544.7,
       "tag": "눌림목",
-      "vol_ratio": 105.1
+      "vol_ratio": 107.1
     },
     {
       "code": "267260",
       "name": "[눌림목] HD현대일렉트릭",
       "market": "KOSPI",
-      "close": 573000,
-      "change": -0.87,
-      "amount_eok": 489.4,
+      "close": 574000,
+      "change": -0.69,
+      "amount_eok": 500.2,
       "tag": "눌림목",
-      "vol_ratio": 83.0
+      "vol_ratio": 84.9
     },
     {
       "code": "307950",
@@ -88,9 +88,9 @@
       "market": "KOSPI",
       "close": 480000,
       "change": -0.41,
-      "amount_eok": 468.5,
+      "amount_eok": 488.0,
       "tag": "눌림목",
-      "vol_ratio": 71.7
+      "vol_ratio": 74.8
     },
     {
       "code": "011200",
@@ -98,39 +98,59 @@
       "market": "KOSPI",
       "close": 24550,
       "change": 3.59,
-      "amount_eok": 416.6,
+      "amount_eok": 420.8,
       "tag": "매집초입",
-      "vol_ratio": 288.0
+      "vol_ratio": 290.9
+    },
+    {
+      "code": "310210",
+      "name": "[눌림목] 보로노이",
+      "market": "KOSDAQ",
+      "close": 227500,
+      "change": -2.99,
+      "amount_eok": 368.0,
+      "tag": "눌림목",
+      "vol_ratio": 87.0
+    },
+    {
+      "code": "226950",
+      "name": "[눌림목] 올릭스",
+      "market": "KOSDAQ",
+      "close": 116400,
+      "change": -0.09,
+      "amount_eok": 335.7,
+      "tag": "눌림목",
+      "vol_ratio": 97.9
     },
     {
       "code": "011070",
       "name": "[눌림목] LG이노텍",
       "market": "KOSPI",
-      "close": 355000,
-      "change": -0.98,
-      "amount_eok": 307.9,
+      "close": 357000,
+      "change": -0.42,
+      "amount_eok": 323.0,
       "tag": "눌림목",
-      "vol_ratio": 55.0
+      "vol_ratio": 57.7
     },
     {
       "code": "006800",
       "name": "[눌림목] 미래에셋증권",
       "market": "KOSPI",
-      "close": 27300,
-      "change": 0.92,
-      "amount_eok": 299.4,
+      "close": 27350,
+      "change": 1.11,
+      "amount_eok": 304.0,
       "tag": "눌림목",
-      "vol_ratio": 100.1
+      "vol_ratio": 101.6
     },
     {
       "code": "000720",
       "name": "[눌림목] 현대건설",
       "market": "KOSPI",
-      "close": 90500,
-      "change": -3.0,
-      "amount_eok": 264.7,
+      "close": 90700,
+      "change": -2.79,
+      "amount_eok": 268.9,
       "tag": "눌림목",
-      "vol_ratio": 63.1
+      "vol_ratio": 64.1
     },
     {
       "code": "218410",
@@ -138,39 +158,29 @@
       "market": "KOSDAQ",
       "close": 92100,
       "change": 0.55,
-      "amount_eok": 262.1,
+      "amount_eok": 268.1,
       "tag": "눌림목",
-      "vol_ratio": 63.0
-    },
-    {
-      "code": "466100",
-      "name": "[눌림목] 클로봇",
-      "market": "KOSDAQ",
-      "close": 28800,
-      "change": 0.35,
-      "amount_eok": 242.3,
-      "tag": "눌림목",
-      "vol_ratio": 119.6
+      "vol_ratio": 64.4
     },
     {
       "code": "042660",
       "name": "[눌림목] 한화오션",
       "market": "KOSPI",
-      "close": 52800,
-      "change": 0.38,
-      "amount_eok": 240.6,
+      "close": 53000,
+      "change": 0.76,
+      "amount_eok": 248.2,
       "tag": "눌림목",
-      "vol_ratio": 70.5
+      "vol_ratio": 72.7
     },
     {
       "code": "323280",
       "name": "[20일선돌파] 태성",
       "market": "KOSDAQ",
-      "close": 51500,
-      "change": 6.19,
-      "amount_eok": 225.4,
+      "close": 51800,
+      "change": 6.8,
+      "amount_eok": 235.6,
       "tag": "20일선돌파",
-      "vol_ratio": 185.2
+      "vol_ratio": 193.4
     },
     {
       "code": "140410",
@@ -186,21 +196,11 @@
       "code": "047810",
       "name": "[눌림목] 한국항공우주",
       "market": "KOSPI",
-      "close": 110800,
-      "change": -2.38,
-      "amount_eok": 215.8,
+      "close": 111600,
+      "change": -1.67,
+      "amount_eok": 219.7,
       "tag": "눌림목",
-      "vol_ratio": 55.7
-    },
-    {
-      "code": "047040",
-      "name": "[눌림목] 대우건설",
-      "market": "KOSPI",
-      "close": 11710,
-      "change": -2.17,
-      "amount_eok": 193.8,
-      "tag": "눌림목",
-      "vol_ratio": 67.8
+      "vol_ratio": 56.7
     }
   ]
 }
